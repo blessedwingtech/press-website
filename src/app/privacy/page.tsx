@@ -3,9 +3,12 @@ import { ArrowLeft, Shield, Lock, Eye, Bell, Database } from 'lucide-react';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: "Politique de Confidentialité & Protection des Données | PressTonik",
+  title: "Politique de Confidentialité & Protection des Données",
   description:
     "Transparence sur le traitement de vos données personnelles, authentification Google, cookies AdSense, notifications Web Push et sécurité sur PressTonik.",
+  alternates: {
+    canonical: `${process.env.NEXTAUTH_URL || 'https://press.bittonik.com'}/privacy`,
+  },
 };
 
 export const revalidate = 3600; // Cache d'une heure

@@ -1,0 +1,39 @@
+# PressTonik
+
+> Plateforme indépendante de journalisme, d'enquêtes et de publication directe dédiée à Haïti et à la diaspora, opérée par Blessed Wing Technology (BWT).
+
+PressTonik permet aux journalistes, analystes et chroniqueurs indépendants de publier en continu sous leur propre signature ou nom de plume, tout en offrant aux lecteurs un accès clair aux faits, aux opinions et aux enquêtes approfondies.
+
+## Pages principales
+- [Accueil](https://press.bittonik.com): Actualités à la Une et flux éditorial en continu.
+- [Dernières actualités](https://press.bittonik.com/latest): Fil chronologique des publications récentes.
+- [À propos de PressTonik](https://press.bittonik.com/a-propos): Modèle de plateforme ouverte, sécurité des auteurs et rôle technique de BWT.
+- [Charte éditoriale et déontologique](https://press.bittonik.com/charte): Principes d'exactitude, séparation des genres, anti-plagiat et transparence.
+- [Abonnement PressTonik VIP](https://press.bittonik.com/abonnement): Offres VIP, tarifs publics et moyens de paiement.
+- [FAQ PressTonik](https://press.bittonik.com/faq): Réponses factuelles sur le fonctionnement, l'accréditation et les abonnements.
+- [Avis des lecteurs](https://press.bittonik.com/avis): Retours publics de la communauté de lecteurs.
+- [Conditions d'utilisation](https://press.bittonik.com/terms): Cadre juridique et règles d'utilisation de la plateforme.
+- [Politique de confidentialité](https://press.bittonik.com/privacy): Transparence sur la gestion des données personnelles.
+- [Flux RSS](https://press.bittonik.com/feed.xml): Flux de syndication des articles publiés.
+
+## Fonctionnement éditorial
+- **Genres éditoriaux explicites** : Chaque article indique sa nature (`Actualité`, `Reportage`, `Enquête`, `Analyse`, `Opinion`, `Communiqué`, `Partenaire`).
+- **Accréditation Journaliste Vérifié** : Processus optionnel fondé sur des travaux publiés, une présence publique vérifiable et l'adhésion à la charte déontologique, sans collecte de pièce d'identité gouvernementale.
+- **Modèle économique auteur** : 85 % des revenus issus des dons et soutiens lecteurs reviennent directement à l'auteur (15 % dédiés à l'infrastructure technique).
+
+## Offres et tarifs publics (PressTonik VIP)
+- **Formule Mensuelle** : 4,99 $ USD ou 650 HTG / mois.
+- **Formule Annuelle** : 39,99 $ USD ou 5 200 HTG / an.
+- **Avantages** : Lecture sans publicité, accès aux enquêtes exclusives VIP, badge VIP, synthèse audio et mode Zen.
+- **Paiements publics** : MonCash (HTG), Carte Bancaire (Visa/Mastercard) et PayPal via BitTonik Pay-Hub.
+
+## Écosystème BitTonik & Fondateur
+- **Maison mère / Opérateur technique** : [Blessed Wing Technology / BitTonik](https://bittonik.com)
+- **Fondateur** : [Louis Bentzky](https://bittonik.com/fondateur/) ([Profil personnel](https://bentz.bittonik.com))
+- **Services de l'écosystème** :
+  - [PressTonik](https://press.bittonik.com) — Presse et journalisme indépendant
+  - [ShopTonik](https://shop.bittonik.com) — Place de marché et boutiques en ligne
+  - [BiblioTonik](https://biblio.bittonik.com) — Bibliothèque et ressources numériques
+  - [MemoTonik](https://memo.bittonik.com) — Outils de notes et mémos
+  - [BitTonik Pay-Hub](https://pay.bittonik.com) — Passerelle de paiement (MonCash, cartes, PayPal)
+- **Contact public** : contact@bittonik.com

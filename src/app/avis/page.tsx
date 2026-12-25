@@ -3,8 +3,11 @@ import { MessageSquare } from 'lucide-react';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Avis des Lecteurs | PressTonik',
+  title: 'Avis des Lecteurs',
   description: 'Découvrez ce que nos lecteurs pensent de la plateforme d\'actualités PressTonik.',
+  alternates: {
+    canonical: `${process.env.NEXTAUTH_URL || 'https://press.bittonik.com'}/avis`,
+  },
 };
 
 export default function AvisPage() {

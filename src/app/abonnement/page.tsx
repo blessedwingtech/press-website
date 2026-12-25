@@ -19,9 +19,12 @@ import {
 import SubscriptionCard from '@/components/SubscriptionCard';
 
 export const metadata = {
-  title: 'Abonnement PressTonik VIP & PRO | Journalisme Indépendant',
+  title: 'Abonnement PressTonik VIP & PRO — Journalisme Indépendant',
   description:
     'Rejoignez le cercle des membres VIP de PressTonik. Profitez d’une expérience sans publicité, des dossiers d’investigation exclusifs et soutenez la rédaction.',
+  alternates: {
+    canonical: `${process.env.NEXTAUTH_URL || 'https://press.bittonik.com'}/abonnement`,
+  },
 };
 
 export default async function AbonnementPage() {

@@ -411,7 +411,7 @@ export default async function ArticleDetail({ params }: ArticlePageProps) {
 
           {/* LE PAYWALL SÉCURISÉ CÔTÉ SERVEUR */}
           {isPaywalled && (
-            <div className="relative mt-2 pt-14 pb-12 px-6 sm:px-10 rounded-2xl bg-gradient-to-t from-slate-100 via-white to-transparent dark:from-slate-950 dark:via-slate-900 dark:to-transparent border border-amber-400/40 dark:border-amber-500/30 text-center space-y-4 shadow-xl dark:shadow-2xl">
+            <div id="article-paywall" className="relative mt-2 pt-14 pb-12 px-6 sm:px-10 rounded-2xl bg-gradient-to-t from-slate-100 via-white to-transparent dark:from-slate-950 dark:via-slate-900 dark:to-transparent border border-amber-400/40 dark:border-amber-500/30 text-center space-y-4 shadow-xl dark:shadow-2xl">
               <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-amber-500/20 to-emerald-500/20 border border-amber-500/40 text-amber-500 dark:text-amber-400 flex items-center justify-center mx-auto shadow-lg shadow-amber-500/10 dark:shadow-amber-950/40">
                 <Lock className="w-6 h-6" />
               </div>

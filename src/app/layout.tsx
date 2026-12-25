@@ -202,6 +202,8 @@ export default function RootLayout({
                 <span className="text-slate-300 dark:text-slate-700 hidden sm:inline">•</span>
                 <Link href="/charte" className="text-slate-600 dark:text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors whitespace-nowrap">Charte éditoriale</Link>
                 <span className="text-slate-300 dark:text-slate-700 hidden sm:inline">•</span>
+                <Link href="/faq" className="text-slate-600 dark:text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors whitespace-nowrap">FAQ</Link>
+                <span className="text-slate-300 dark:text-slate-700 hidden sm:inline">•</span>
                 <Link href="/request-account" className="text-slate-600 dark:text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors whitespace-nowrap">Demander un compte</Link>
                 <span className="text-slate-300 dark:text-slate-700 hidden sm:inline">•</span>
                 <Link href="/terms" className="text-slate-600 dark:text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors whitespace-nowrap">Conditions d&apos;utilisation</Link>

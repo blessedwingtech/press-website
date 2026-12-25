@@ -21,10 +21,34 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.9,
     },
     {
+      url: `${baseUrl}/abonnement`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/a-propos`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/charte`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/faq`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly',
+      priority: 0.75,
+    },
+    {
       url: `${baseUrl}/avis`,
       lastModified: new Date(),
       changeFrequency: 'daily',
-      priority: 0.7,
+      priority: 0.65,
     },
     {
       url: `${baseUrl}/terms`,
@@ -80,6 +104,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       select: {
         slug: true,
         datePublication: true,
+        updatedAt: true,
       },
       orderBy: {
         datePublication: 'desc',
@@ -89,7 +114,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
     articleRoutes = articles.map((article) => ({
       url: `${baseUrl}/articles/${article.slug}`,
-      lastModified: article.datePublication,
+      lastModified: article.updatedAt || article.datePublication,
       changeFrequency: 'daily' as const,
       priority: 0.85,
     }));
@@ -97,5 +122,29 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     console.error('Erreur récupération articles sitemap:', err);
   }
 
-  return [...staticRoutes, ...categoryRoutes, ...articleRoutes];
+  // 4. Profils publics des journalistes ayant au moins un article publié
+  let authorRoutes: MetadataRoute.Sitemap = [];
+  try {
+    const authors = await db.user.findMany({
+      where: {
+        articles: {
+          some: { published: true },
+        },
+      },
+      select: {
+        id: true,
+      },
+    });
+
+    authorRoutes = authors.map((author) => ({
+      url: `${baseUrl}/auteurs/${author.id}`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly' as const,
+      priority: 0.65,
+    }));
+  } catch (err) {
+    console.error('Erreur récupération auteurs sitemap:', err);
+  }
+
+  return [...staticRoutes, ...categoryRoutes, ...articleRoutes, ...authorRoutes];
 }

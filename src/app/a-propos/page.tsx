@@ -3,9 +3,12 @@ import Link from 'next/link';
 import { ArrowLeft, Compass, Shield, Users, Sparkles, Scale, Globe, Feather, HeartHandshake } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: "À propos de PressTonik | Plateforme d'information & Outils pour Journalistes Indépendants",
+  title: "À propos de PressTonik — Plateforme d'information & Outils pour Journalistes Indépendants",
   description:
     "Découvrez la mission de PressTonik : une plateforme technologique ouverte et souveraine dédiée aux journalistes indépendants, analystes et citoyens d'Haïti et de la diaspora.",
+  alternates: {
+    canonical: `${process.env.NEXTAUTH_URL || 'https://press.bittonik.com'}/a-propos`,
+  },
 };
 
 export default function AProposPage() {

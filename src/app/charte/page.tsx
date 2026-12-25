@@ -3,9 +3,12 @@ import Link from 'next/link';
 import { ArrowLeft, Scale, CheckCircle2, ShieldAlert, FileText, Sparkles, BookOpen, RefreshCw } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: "Charte Éditoriale & Déontologique | PressTonik",
+  title: "Charte Éditoriale & Déontologique",
   description:
     "Règles déontologiques, principes d'exactitude des faits, séparation des genres, anti-plagiat et transparence applicables à tous les rédacteurs de PressTonik.",
+  alternates: {
+    canonical: `${process.env.NEXTAUTH_URL || 'https://press.bittonik.com'}/charte`,
+  },
 };
 
 export default function ChartePage() {

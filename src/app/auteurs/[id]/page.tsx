@@ -17,6 +17,7 @@ import SupportBox from '@/components/SupportBox';
 import JournalistNewsletterCard from '@/components/JournalistNewsletterCard';
 import { Metadata } from 'next';
 import { formatArticleDate } from '@/lib/date';
+import { AuthorProfileJsonLd, BreadcrumbJsonLd } from '@/components/JsonLd';
 
 export const revalidate = 60;
 
@@ -33,7 +34,7 @@ export async function generateMetadata({ params }: AuthorPageProps): Promise<Met
   });
 
   if (!author) {
-    return { title: 'Auteur introuvable | PressTonik' };
+    return { title: 'Auteur introuvable' };
   }
 
   const baseUrl = process.env.NEXTAUTH_URL || 'https://press.bittonik.com';
@@ -91,8 +92,33 @@ export default async function AuthorProfilePage({ params }: AuthorPageProps) {
   const totalVotes = ratings.length;
   const avgRating = totalVotes > 0 ? (ratings.reduce((acc, r) => acc + r.stars, 0) / totalVotes).toFixed(1) : '0.0';
 
+  const baseUrl = process.env.NEXTAUTH_URL || 'https://press.bittonik.com';
+  const sameAsLinks: string[] = [];
+  if (author.twitter) {
+    sameAsLinks.push(author.twitter.startsWith('http') ? author.twitter : `https://x.com/${author.twitter.replace('@', '')}`);
+  }
+  const photoUrl = author.profilePhoto
+    ? author.profilePhoto.startsWith('http')
+      ? author.profilePhoto
+      : `${baseUrl}${author.profilePhoto}`
+    : null;
+
   return (
     <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex-grow w-full space-y-10">
+      <AuthorProfileJsonLd
+        id={author.id}
+        name={author.name}
+        bio={author.bio}
+        image={photoUrl}
+        sameAs={sameAsLinks}
+        baseUrl={baseUrl}
+      />
+      <BreadcrumbJsonLd
+        items={[
+          { name: 'Accueil', url: baseUrl },
+          { name: author.name, url: `${baseUrl}/auteurs/${author.id}` },
+        ]}
+      />
       {/* Bouton retour */}
       <div>
         <Link

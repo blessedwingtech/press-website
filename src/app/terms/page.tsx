@@ -3,9 +3,12 @@ import Link from 'next/link';
 import { ArrowLeft, ShieldCheck, CreditCard, Award, Lock, Scale, UserCheck, Sparkles, Globe, BellRing } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: "Conditions Générales d'Utilisation & Charte Écosystème | PressTonik",
+  title: "Conditions Générales d'Utilisation & Charte Écosystème",
   description:
     "Conditions générales d'utilisation, charte des abonnements VIP, modèle de rémunération des journalistes (85/15), adhésion sécurisée et gouvernance de PressTonik au sein de Blessed Wing Technology.",
+  alternates: {
+    canonical: `${process.env.NEXTAUTH_URL || 'https://press.bittonik.com'}/terms`,
+  },
 };
 
 export default function TermsPage() {

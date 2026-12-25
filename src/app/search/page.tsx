@@ -4,6 +4,15 @@ import Link from 'next/link';
 import { Calendar, Search, BookOpen } from 'lucide-react';
 import ArticleMedia from '@/components/ArticleMedia';
 import { formatArticleDate } from '@/lib/date';
+import { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: 'Recherche',
+  robots: {
+    index: false,
+    follow: true,
+  },
+};
 
 export const revalidate = 0; // Pas de cache
 
